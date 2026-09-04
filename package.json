@@ -5,7 +5,6 @@
   "main": "src/index.js",
   "scripts": {
     "dev": "nodemon src/index.js",
-    "dev:api": "nodemon src/index.js -- --api",
     "build": "node --check src/index.js",
     "start": "node src/index.js"
   },
